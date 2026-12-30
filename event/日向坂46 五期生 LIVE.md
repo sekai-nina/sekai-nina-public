@@ -42,7 +42,7 @@ source:
     ref: cmrt44s54002vih04b1o4zyda
   - id: 8
     label: 松尾桜トーク 2026.7.21 12:09
-    date: 2026-07-22
+    date: 2026-07-21
     ref: cmru2ygi4003hky04ja6u8key
   - id: 9
     label: 坂井新奈トーク 2026.7.23 12:42

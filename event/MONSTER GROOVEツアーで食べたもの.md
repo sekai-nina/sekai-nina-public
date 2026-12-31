@@ -12,7 +12,7 @@ source:
     url: https://www.hinatazaka46.com/s/official/diary/detail/61155
     label: 坂井新奈ブログ「待ち合わせしたあの夏の日 坂井新奈」
     date: 2025-07-19
-    ref: cmn3mayfw008imowwg8vipnsp
+    ref: cmn3mapsw007wmowwemyd02ga
   - id: 2
     label: 坂井新奈トーク 2025.11.2 10:00
     date: 2025-11-02
@@ -21,7 +21,7 @@ source:
     url: https://www.hinatazaka46.com/s/official/diary/detail/65974
     label: 坂井新奈ブログ「真っ白な空」
     date: 2025-10-04
-    ref: cmn3mddz900gmmowwxje6kw0u
+    ref: cmn3md18900fomowwo128ehas
   - id: 4
     label: 全国ツアー2025愛知キャンペーン
     date: 2025-07-29
@@ -30,27 +30,27 @@ source:
     url: https://www.hinatazaka46.com/s/official/diary/detail/65874
     label: 坂井新奈ブログ「わくわく 坂井新奈」
     date: 2025-09-27
-    ref: cmn3mclhl00dymowwi9xh9am5
+    ref: cmn3mce8h00dcmowwqz582xm7
   - id: 6
     url: https://www.hinatazaka46.com/s/official/diary/detail/65927
     label: 坂井新奈ブログ「真っ青な空 坂井新奈」
     date: 2025-10-01
-    ref: cmn3mcvvm00ewmoww3ul34t8l
+    ref: cmn3mclsn00e4mowwv3lrjnl1
   - id: 7
     url: https://www.hinatazaka46.com/s/official/diary/detail/65941
     label: 坂井新奈ブログ「はっぴー」
     date: 2025-10-02
-    ref: cmn3md0ul00fimowwb3qtusoa
+    ref: cmn3mcw7u00f2moww278dqndp
   - id: 8
     url: https://www.hinatazaka46.com/s/official/diary/detail/66158
     label: 坂井新奈ブログ「🩷」
     date: 2025-10-16
-    ref: cmn3meqhd00kqmoww3pnmwj2s
+    ref: cmn3megll00jymowwwbu27bg7
   - id: 9
     url: https://www.hinatazaka46.com/s/official/diary/detail/66328
     label: 坂井新奈ブログ「今日はどんな1日になるかな~」
     date: 2025-10-25
-    ref: cmn3mfly900nqmowwwjs7ropo
+    ref: cmn3mfaip00msmowwczk5t6ht
 ---
 
 坂井新奈が2025年の全国ツアーMONSTER GROOVEにて、各地域で何を食べたのかについてまとめる。
